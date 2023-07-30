@@ -35,7 +35,7 @@ Strategies:
 	{"name": "Kill Putrid Crystalian trio"},
 	{"name": "Kill Wormface"},
 
-[Kill Royal Revenant (Kingsrealm Ruins)]()
+[Kill Royal Revenant (Kingsrealm Ruins)](https://github.com/rmirabelli/strat4bingus/wiki/Kill-a-royal-revenant-(kings-realm-ruins))
 
 	{"name": "Kill Greyoll without status effects"},
 	{"name": "Kill a Dragonkin Soldier"},
