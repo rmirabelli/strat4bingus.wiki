@@ -34,7 +34,9 @@ Strategies:
 	{"name": "Kill Elemer of the Briar"},
 	{"name": "Kill Putrid Crystalian trio"},
 	{"name": "Kill Wormface"},
-[Kill Royal Revenant (Kingsrealm Ruins)]
+
+[Kill Royal Revenant (Kingsrealm Ruins)]()
+
 	{"name": "Kill Greyoll without status effects"},
 	{"name": "Kill a Dragonkin Soldier"},
 	{"name": "Kill a Magma Wyrm boss"},
